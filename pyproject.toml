@@ -54,7 +54,7 @@ ml = ["scikit-learn"]
 uvloop = ["uvloop"]
 
 [tool.poetry.group.dev.dependencies]
-black = "^22.10.0"
+black = ">=22.10,<26.0"
 isort = "^5.10.1"
 pre-commit = "^2.20.0"
 pylint = "^2.15.5"
